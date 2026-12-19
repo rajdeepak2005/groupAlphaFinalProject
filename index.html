@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GitHub Connection Experiment</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 640px; margin: 12vh auto; padding: 24px; line-height: 1.5; }
+    main { border: 1px solid #ddd; border-radius: 16px; padding: 28px; }
+    button { border: 0; border-radius: 8px; padding: 12px 18px; background: #1769e0; color: white; font-size: 1rem; cursor: pointer; }
+    #count { font-size: 2rem; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Hello, GitHub!</h1>
+    <p>This tiny page was created through the connected GitHub account.</p>
+    <p>Button clicks: <span id="count">0</span></p>
+    <button id="increment">Click me</button>
+  </main>
+  <script>
+    let count = 0;
+    document.getElementById("increment").addEventListener("click", () => {
+      count += 1;
+      document.getElementById("count").textContent = count;
+    });
+  </script>
+</body>
+</html>
